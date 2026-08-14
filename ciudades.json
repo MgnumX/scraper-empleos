@@ -1,0 +1,85 @@
+{
+  "valencia": {
+    "label": "Valencia",
+    "tokens": ["valencia"],
+    "dist_max_km": 20,
+    "coords": [39.4697, -0.3763],
+    "pueblos": {
+      "valencia": [39.4697, -0.3763], "alzira": [39.1512, -0.4347], "paterna": [39.5259, -0.4733],
+      "sagunt": [39.6793, -0.2786], "meliana": [39.5285, -0.3489], "torrent": [39.4367, -0.4656],
+      "gandia": [38.9676, -0.1803], "manises": [39.4930, -0.4621], "xativa": [38.9881, -0.5200],
+      "requena": [39.4881, -1.1002], "utiel": [39.5681, -1.2052], "chiva": [39.4726, -0.7178],
+      "cheste": [39.4939, -0.6842], "picanya": [39.4354, -0.4359], "quart de poblet": [39.4827, -0.4439],
+      "oliva": [38.9202, -0.1209]
+    }
+  },
+  "malaga": {
+    "label": "Málaga",
+    "tokens": ["málaga", "malaga"],
+    "dist_max_km": 60,
+    "coords": [36.7648, -4.4422],
+    "pueblos": {
+      "malaga": [36.7648, -4.4422], "marbella": [36.5075, -4.8047], "torremolinos": [36.6243, -4.4995],
+      "fuengirola": [36.5388, -4.6234], "benalmadena": [36.5945, -4.5723], "estepona": [36.4268, -5.1468],
+      "mijas": [36.5558, -4.6950], "ronda": [36.7421, -5.1666], "antequera": [37.0184, -4.5597],
+      "nerja": [36.7469, -3.8790], "velez-malaga": [36.7818, -4.0988], "coin": [36.6601, -4.7566],
+      "archidona": [37.0946, -4.3907], "alhaurin": [36.6421, -4.6867], "alora": [36.8239, -4.7063]
+    }
+  },
+  "a-coruna": {
+    "label": "A Coruña",
+    "tokens": ["a coruña", "a coruna", "la coruña", "la coruna", "coruña", "coruna"],
+    "dist_max_km": 20,
+    "coords": [43.3466, -8.4127],
+    "pueblos": {
+      "a coruna": [43.3466, -8.4127], "ferrol": [43.5113, -8.2625], "arteixo": [43.3046, -8.5079],
+      "betanzos": [43.2757, -8.2326], "culleredo": [43.2779, -8.4112], "oleiros": [43.3548, -8.3291],
+      "cambre": [43.2816, -8.3338], "carballo": [43.2086, -8.6668], "naron": [43.5318, -8.1565],
+      "santiago": [42.9065, -8.5193]
+    }
+  },
+  "alicante": {
+    "label": "Alicante",
+    "tokens": ["alicante"],
+    "dist_max_km": 25,
+    "coords": [38.3436, -0.4882],
+    "pueblos": {
+      "alicante": [38.3436, -0.4882], "elche": [38.2653, -0.6988], "torrevieja": [37.9775, -0.6828],
+      "benidorm": [38.5406, -0.1291], "san vicente del raspeig": [38.3964, -0.5250],
+      "denia": [38.8408, 0.1061], "javea": [38.7894, 0.1634], "villajoyosa": [38.5101, -0.2296],
+      "callosa": [38.1252, -0.8779]
+    }
+  },
+  "murcia": {
+    "label": "Murcia",
+    "tokens": ["murcia"],
+    "dist_max_km": 25,
+    "coords": [37.9348, -1.1131],
+    "pueblos": {
+      "murcia": [37.9348, -1.1131], "cartagena": [37.6155, -0.9875], "lorca": [37.6952, -1.7723],
+      "molina de segura": [38.0572, -1.2095], "torre-pacheco": [37.7847, -0.9668],
+      "yecla": [38.6136, -1.1158], "cehegin": [38.0925, -1.7988]
+    }
+  },
+  "sevilla": {
+    "label": "Sevilla",
+    "tokens": ["sevilla"],
+    "dist_max_km": 25,
+    "coords": [37.3886, -5.9953],
+    "pueblos": {
+      "sevilla": [37.3886, -5.9953], "dos hermanas": [37.2837, -5.9227], "alcala de guadaira": [37.3398, -5.8408],
+      "camas": [37.4020, -6.0332], "mairena del alcor": [37.3731, -5.7489], "utrera": [37.1825, -5.7818],
+      "coria del rio": [37.2892, -6.0535], "santiponce": [37.4356, -6.0399]
+    }
+  },
+  "zaragoza": {
+    "label": "Zaragoza",
+    "tokens": ["zaragoza"],
+    "dist_max_km": 25,
+    "coords": [41.6916, -0.9101],
+    "pueblos": {
+      "zaragoza": [41.6916, -0.9101], "calatayud": [41.3528, -1.6423], "borja": [41.8348, -1.5330],
+      "tarazona": [41.9065, -1.7216], "caspe": [41.2368, -0.0395]
+    }
+  }
+}

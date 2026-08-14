@@ -1,0 +1,29 @@
+{
+  "lever": [
+    "jobandtalent",
+    "spotify"
+  ],
+  "greenhouse": [
+    "cabify",
+    "typeform",
+    "n26"
+  ],
+  "workable": [
+    "sino",
+    "dos",
+    "arroba",
+    "madia",
+    "rosebud",
+    "siberia",
+    "nectar",
+    "brava",
+    "sensei",
+    "truman"
+  ],
+  "teamtailor": [
+    {
+      "cuenta": "lunar",
+      "dominio": "jobs.lunar.app"
+    }
+  ]
+}

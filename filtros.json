@@ -1,0 +1,69 @@
+{
+  "salario_min_abs": 1300,
+  "inscritos_max": 800,
+  "negativos": [
+    "gpv", "punto de venta", "promotor", "trade marketing",
+    "tecnico de sonido", "tecnico de iluminacion", "montador", "cableado",
+    "jefe de sala", "jefa de sala", "taquillero", "taquillera",
+    "telecomunicaciones", "experto en telecomunicaciones", "ingeniero de telecomunicaciones",
+    "redes electricas", "integracion de sistemas",
+    "english teacher", "english teachers", "profesor de ingles", "academia de idiomas",
+    "preparador de pedidos", "camara frio", "cámara frío", "panaderia", "panificadora",
+    "preventa", "supervisor montaje", "montajes tecnologicos", "retail", "language solutions"
+  ],
+  "excluir_descripcion": [
+    "imprenta", "preimpresion", "pre-impresion", "impresion digital",
+    "operador de maquinaria", "taller de impresion", "uv"
+  ],
+  "bonus_industria": {
+    "pts": 25,
+    "titulo_empresa": [
+      "productora de cine", "productora audiovisual", "producciones", "producciones audiovisuales",
+      "estudio de postproduccion", "estudio de post-produccion", "festival de cine",
+      "festival de cortometrajes", "production company", "film studio", "productora cinematografica",
+      "productora de cortometrajes", "productora de documentales", "estudio de doblaje"
+    ],
+    "contexto": [
+      "cine", "rodaje", "producciones", "produccion audiovisual", "producción audiovisual",
+      "documental", "festival", "postproduccion", "post-producción", "postproducción",
+      "estudio de grabacion", "estudio de grabación", "director de fotografia", "director de fotografía",
+      "do de fotografia", "do de fotografía", "largometraje", "cortometraje", "colorista",
+      "davinci resolve"
+    ]
+  },
+  "bonus_descripcion": {
+    "pts": 20,
+    "keywords": [
+      "rodaje", "largometraje", "cortometraje", "documental",
+      "cobertura de eventos culturales", "foto fija", "produccion audiovisual", "producción audiovisual",
+      "postproduccion", "postproducción", "colorista"
+    ]
+  },
+  "avisos": [
+    {
+      "id": "multirol",
+      "pts": -5,
+      "min_grupos": 3,
+      "grupos": {
+        "produccion": ["grabar", "editar videos", "editar vídeos", "reels", "tiktok", "disenar piezas", "disenar piezas creativas", "produccion audiovisual", "edicion de video", "postproduccion"],
+        "estrategia": ["estrategia de contenidos", "estrategia de redes", "calendario de publicaciones", "community management", "gestion de redes sociales", "gestionar las redes sociales", "analytics", "metricas", "métricas", "social media manager", "estrategia de marca"],
+        "pauta": ["meta ads", "facebook ads", "google ads", "campanas de publicidad", "campañas de publicidad", "campanas pagadas", "campañas pagadas", "pauta publicitaria", "media buying", "traffic", "publicidad pagada", "inversion publicitaria", "inversión publicitaria"],
+        "eventos": ["eventos presenciales", "cubrir eventos", "en directo", "grabaciones en vivo", "cobertura de eventos"]
+      }
+    },
+    {
+      "id": "solo_eventos",
+      "pts": -3,
+      "min_grupos": 1,
+      "grupos": {
+        "disponibilidad": ["disponibilidad total", "disponibilidad inmediata", "total disponibilidad", "disponible 24/7", "24 horas al dia", "24 horas al día", "fines de semana", "festivos", "turnos de fin de semana"],
+        "desplazamientos": ["desplazarse", "vehiculo", "coche propio", "viajes frecuentes", "disponibilidad para viajar", "traslados"]
+      }
+    }
+  ],
+  "no_objetivo": [
+    "madrid", "barcelona", "bilbao", "granada", "pamplona", "vitoria",
+    "santander", "oviedo", "gijón", "gijon", "huelva", "cadiz", "cádiz",
+    "castellon", "castellón", "almeria", "almería", "jaen", "jaén", "cordoba", "córdoba"
+  ]
+}
