@@ -1,22 +1,22 @@
 # scraper-empleos
 
-Scraper de ofertas de empleo publicado por portales ATS (InfoJobs, Trabajos.com y
-fuentes internacionales). Rate-limit por host, cache HTTP en disco (24 h), reintentos
-con backoff y salida en JSON/CSV/Markdown. Python 3.12.
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-12%2F12%20green-2EAD33)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
-## Requisitos
-
-- Python 3.10+
-- `pip install -r requirements.txt`
+Scraper de ofertas de empleo de portales ATS (InfoJobs, Trabajos.com e internacionales).
+Rate-limit por host, cache HTTP en disco (24 h), reintentos con backoff y salida en
+JSON/CSV/Markdown.
 
 ## Ejecutar
 
 ```bash
-python -m pytest -v        # 12 tests, sin red
-python scraper_empleos.py  # corrida real
+pip install -r requirements.txt
+python -m pytest -v    # 12 tests, sin red
+python scraper_empleos.py
 ```
 
-## Cómo está organizado
+## Organización
 
 | Archivo | Función |
 |---|---|
@@ -25,14 +25,10 @@ python scraper_empleos.py  # corrida real
 | `scraper_empleos.py` | orquestador |
 | `tests/` | tests deterministas de las piezas de texto |
 
-La config vive en JSON: `ciudades.json` (ciudades objetivo) y `filtros.json` (criterios
-de descarte). Editar un JSON, no el código.
+La config vive en JSON: `ciudades.json` (ciudades objetivo) y `filtros.json`
+(criterios de descarte). Se edita el JSON, no el código.
 
-## Nota sobre los portales
+## Limitación
 
-Los tests cubren la lógica, no el scraping en vivo. Si un portal cambia su HTML, el
-adaptador correspondiente necesita ajuste.
-
-## Licencia
-
-MIT
+Los tests cubren la lógica, no el scraping en vivo. Si un portal cambia su HTML,
+el adaptador correspondiente necesita ajuste.
